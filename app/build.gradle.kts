@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "app.kiesel"
-    compileSdk = 37
+    compileSdk { version = release(37) { minorApiLevel = 1 } }
 
     defaultConfig {
         applicationId = "app.kiesel"
@@ -37,9 +37,9 @@ android {
 
 dependencies {
     implementation(project(":core"))
-    implementation(platform("androidx.compose:compose-bom:2026.09.00"))
+    implementation(platform("androidx.compose:compose-bom:2026.12.00"))
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-extended")
-    implementation("androidx.activity:activity-compose:1.13.0")
-    implementation("org.maplibre.gl:android-sdk-opengl:13.7.1")
+    implementation("androidx.activity:activity-compose:1.13.1")
+    implementation("org.maplibre.gl:android-sdk-opengl:13.8.1")
 }
