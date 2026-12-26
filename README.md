@@ -121,5 +121,9 @@ Judge speed on the release build: debuggable builds are several times slower on 
   - `Language.kt`: localized instructions, distances, durations, voice.
   - `assets/style.json`: map style with `@color` tokens filled per theme.
 
+## License
+
+The code is under the [MIT license](LICENSE). The map packs keep the licenses of their data.
+
 Map data © OpenStreetMap contributors, © OpenMapTiles. Heights: SRTM via AWS Terrain
 Tiles.
